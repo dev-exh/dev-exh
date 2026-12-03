@@ -1,16 +1,27 @@
-## Hi there 👋
 
-<!--
-**dev-exh/dev-exh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I am Devesh Prajapat!
 
-Here are some ideas to get you started:
+## About Me
+- B.Tech CSE (AI & ML) student at K.R. Mangalam University.
+- Currently learning Python, Web Development, and Git/GitHub.
+- Interested in Artificial Intelligence, Machine Learning, and Full-Stack Development.
+- Building projects and improving my programming skills.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+- Languages: Python, JavaScript, HTML, CSS
+- Tools: Git, GitHub, VS Code
+
+## Featured Projects
+- Web Development Capstone
+- Python NumPy Array Analyzer
+- Arduino Smart Fire Detection System
+
+## Currently Working On
+- Semester projects
+- Improving programming fundamentals
+- Developing practical projects
+
+## Connect With Me
+- LinkedIn: https://www.linkedin.com/in/devesh-prajapat-972011431/
+- GitHub: https://github.com/dev-exh
+- Email: dv.verse984@gmail.com
